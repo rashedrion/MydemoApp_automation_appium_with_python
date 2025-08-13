@@ -1,0 +1,4 @@
+appium-python-client
+selenium
+pytest
+pytest-html

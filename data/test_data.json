@@ -1,0 +1,16 @@
+{
+    "username": "bob@example.com",
+    "password": "10203040",
+    "shipping": {
+        "full_name": "Rashedujjaman",
+        "address": "123 Main St",
+        "city": "Springfield",
+        "zip": "12345",
+        "country": "Bangladesh"
+    },
+    "payment": {
+        "card_number": "4111111111111111",
+        "expiry": "12/30",
+        "cvv": "123"
+    }
+}
